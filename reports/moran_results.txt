@@ -1,0 +1,22 @@
+Analyse d'autocorrelation spatiale - pauvrete territoriale, Cote d'Ivoire
+
+Moran's I global (% quintile pauvre) = 0.354
+p-value (999 permutations) = 0.0060
+Interpretation : autocorrelation spatiale positive significative
+
+Clusters LISA par district :
+      district_nom  pct_quintile_pauvre                                    lisa_quadrant_label  lisa_significatif
+           Abidjan             5.167173  Low-Low (pauvrete faible entouree de pauvrete faible)               True
+     Bas-Sassandra            57.154742       High-High (pauvrete elevee entouree de pauvrete)              False
+             Comoé            26.783969  Low-Low (pauvrete faible entouree de pauvrete faible)              False
+          Denguélé            48.712206       High-High (pauvrete elevee entouree de pauvrete)              False
+       Gôh-Djiboua            42.648402 Low-High (pauvrete faible entouree de pauvrete elevee)              False
+              Lacs            45.454545 High-Low (pauvrete elevee entouree de pauvrete faible)              False
+           Lagunes            38.661710  Low-Low (pauvrete faible entouree de pauvrete faible)              False
+         Montagnes            64.192496       High-High (pauvrete elevee entouree de pauvrete)               True
+Sassandra-Marahoué            63.232682       High-High (pauvrete elevee entouree de pauvrete)              False
+           Savanes            56.090652       High-High (pauvrete elevee entouree de pauvrete)              False
+   ValléeduBandama            46.365422       High-High (pauvrete elevee entouree de pauvrete)              False
+            Woroba            60.745614       High-High (pauvrete elevee entouree de pauvrete)               True
+      Yamoussoukro            21.046644 Low-High (pauvrete faible entouree de pauvrete elevee)              False
+            Zanzan            50.668037 High-Low (pauvrete elevee entouree de pauvrete faible)              False
