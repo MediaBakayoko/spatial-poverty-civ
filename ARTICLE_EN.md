@@ -55,9 +55,9 @@ determinants.
 - Only 14 spatial units (districts) : statistical power would increase with region-level
   analysis (31 units) or a multi-country extension.
 - DHS wealth quintile is not an official monetary poverty measure.
-- Abidjan appears as a "High-High" LISA cluster, a local statistical artifact driven by
-  contrast with its immediate neighbors (Lagunes, Comoé), not an indication that the economic
-  capital is genuinely poor - flagged explicitly to avoid misreading the map.
+- With only 14 spatial units, individual LISA cluster significance is sensitive (only
+  Montagnes, Woroba, and Abidjan reach p<0.05) ; the broader visual pattern (Northwest/West
+  high-poverty, Southeast low-poverty) remains clear on the map nonetheless.
 
 ## Reproducibility
 ```bash

@@ -31,12 +31,12 @@ pauvrete territoriale n'est PAS distribuee au hasard dans l'espace, elle forme d
 geographiques statistiquement significatifs.
 
 **Clusters LISA significatifs (p<0,05)** :
-- **High-High (pauvrete elevee entouree de pauvrete elevee)** : Montagnes, Woroba, Abidjan*
-  (note : Abidjan ressort en High-High car son tres faible taux cree un contraste statistique
-  local avec Lagunes/Comoé, voir limite ci-dessous)
-- L'ensemble du Nord-Ouest, Ouest et Centre-Ouest forme un vaste cluster de pauvrete elevee
+- **High-High (pauvrete elevee entouree de pauvrete elevee)** : Montagnes, Woroba.
+- **Low-Low (pauvrete faible entouree de pauvrete faible)** : Abidjan.
+- L'ensemble du Nord-Ouest, Ouest et Centre-Ouest forme un vaste ensemble de pauvrete elevee
   contigue (Denguélé, Woroba, Savanes, Montagnes, Sassandra-Marahoué, Bas-Sassandra,
-  ValléeduBandama).
+  ValléeduBandama), sans que tous ces districts individuellement atteignent la significativite
+  statistique au seuil de 5% (sensible avec seulement 14 unites spatiales).
 - Le Sud-Est (Abidjan, Lagunes, Comoé) forme un cluster distinct de pauvrete faible.
 
 **Modelisation econometrique spatiale** :
@@ -69,10 +69,10 @@ sur des mecanismes de diffusion territoriale non identifies.
   augmente avec davantage d'unites. Une analyse au niveau region (31 unites, plus fin que
   district) ou une extension multi-pays serait plus robuste.
 - Quintile de richesse DHS != pauvrete monetaire officielle (voir note ci-dessus).
-- Le classement LISA d'Abidjan en "High-High" est un artefact statistique local (lie a la forme
-  de la matrice de voisinage et aux valeurs tres contrastees de ses voisins immediats), pas une
-  indication qu'Abidjan est reellement pauvre - signale explicitement pour eviter toute
-  mauvaise interpretation.
+- Avec seulement 14 unites spatiales, la significativite statistique individuelle des clusters
+  LISA est sensible (seuls Montagnes, Woroba et Abidjan atteignent p<0,05) ; le pattern visuel
+  plus large (Nord-Ouest/Ouest en pauvrete elevee, Sud-Est en pauvrete faible) reste neanmoins
+  tres clair sur la carte.
 
 ## Reproductibilite
 ```bash
